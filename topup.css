@@ -1,0 +1,1077 @@
+.topup-wrapper {
+  max-width: 540px; /* Proporsi pas untuk tampilan mobile view */
+  padding-bottom: 90px;
+}
+
+/* GAME HEADER INFO */
+.game-hero {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 34px;
+}
+
+.game-thumb-box {
+  position: relative;
+  width: 118px;
+  min-width: 118px;
+  aspect-ratio: 1 / 1;
+  border: 4px solid #facc15;
+  border-radius: 6px;
+  overflow: visible;
+}
+
+.game-thumb-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 2px;
+  display: block;
+}
+
+.trend-badge {
+  position: absolute;
+  top: -12px;
+  left: -8px;
+  background-color: #facc15;
+  color: #111827;
+  font-family: 'Anton', sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.5px;
+  padding: 2px 10px 2px 6px;
+  border-radius: 3px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  z-index: 2;
+}
+
+.trend-badge i {
+  color: #ea580c;
+}
+
+.game-hero-info h1 {
+  font-family: 'Anton', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 400;
+  letter-spacing: 0.4px;
+  line-height: 1.2;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+.game-hero-info p {
+  font-size: 0.68rem;
+  color: #e2e8f0;
+  line-height: 1.45;
+}
+
+/* STEP CONTAINERS (1, 2, 3) */
+.step-card {
+  position: relative;
+  background-color: #e5e7eb;
+  color: #111827;
+  border-radius: 28px;
+  padding: 22px 18px 24px;
+  margin-top: 38px;
+}
+
+.step-badge {
+  position: absolute;
+  top: -22px;
+  left: 14px;
+  width: 44px;
+  height: 44px;
+  background-color: #facc15;
+  color: #0b0b22;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 800;
+  font-size: 1.15rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+}
+
+.step-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.92rem;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  margin-left: 46px;
+  margin-bottom: 16px;
+  color: #090d16;
+  text-transform: uppercase;
+}
+
+/* STEP 1: USER ID & ZONE ID */
+.id-inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.id-input {
+  width: 100%;
+  background-color: #f3f4f6;
+  border: 3px solid #2e1d9e;
+  border-radius: 999px;
+  padding: 11px 14px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #2e1d9e;
+  text-align: center;
+  outline: none;
+}
+
+.id-input::placeholder {
+  color: #2e1d9e;
+  opacity: 0.9;
+}
+
+.id-input:focus {
+  border-color: #4f46e5;
+  background-color: #ffffff;
+}
+
+/* STEP 2: NOMINAL CARDS */
+.sub-category {
+  font-size: 0.85rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.best-heading {
+  color: #2e1d9e;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+}
+
+.diamond-heading {
+  color: #2e1d9e;
+  margin-top: 20px;
+  font-size: 0.95rem;
+}
+
+.nominal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.nominal-card {
+  position: relative;
+  background-color: #ffffff;
+  border-radius: 22px;
+  padding: 24px 8px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.nominal-card input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.promo-gold {
+  border: 4px solid #f59e0b;
+}
+
+.reguler-blue {
+  border: 4px solid #1d1688;
+}
+
+.nominal-card:has(input:checked) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(29, 22, 136, 0.25);
+}
+
+.bestseller-tag {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: #2e1065;
+  color: #ffffff;
+  font-size: 0.52rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-bottom-right-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.bestseller-tag i {
+  color: #facc15;
+}
+
+.item-icon {
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 6px;
+  margin-bottom: 6px;
+}
+
+.item-icon img {
+  max-height: 100%;
+  max-width: 68px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.item-name {
+  font-size: 0.65rem;
+  font-weight: 800;
+  color: #111827;
+  line-height: 1.2;
+  margin-bottom: 4px;
+}
+
+.discount-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  flex-wrap: wrap;
+  margin-bottom: 3px;
+}
+
+.disc-pill {
+  background-color: #4ade80;
+  color: #064e3b;
+  font-size: 0.55rem;
+  font-weight: 800;
+  padding: 1px 5px;
+  border-radius: 999px;
+}
+
+.old-price {
+  font-size: 0.55rem;
+  font-weight: 700;
+  color: #1e1b4b;
+}
+
+.new-price {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #ef1d1d;
+  margin-top: 2px;
+}
+
+/* STEP 3: CHECKOUT */
+.checkout-body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 4px;
+}
+
+.summary-top {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.strike-price {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #1e1b4b;
+  text-decoration: line-through;
+}
+
+.save-badge {
+  background-color: #39e81c;
+  color: #052e16;
+  font-size: 0.56rem;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+.final-price {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: #ef1d1d;
+}
+
+.btn-qris {
+  background-color: #39e81c;
+  color: #ffffff;
+  border: none;
+  border-radius: 14px;
+  padding: 13px 18px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: filter 0.15s ease, transform 0.15s ease;
+}
+
+.btn-qris:hover {
+  filter: brightness(0.95);
+  transform: translateY(-1px);
+}
+
+.id-inputs.single-input {
+  grid-template-columns: 1fr;
+}
+
+/* IKON BULAT ABU-ABU (VALORANT VP) */
+.vp-badge {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 6px auto;
+}
+
+.vp-badge img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.checkout-item-name {
+  font-size: 0.65rem;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 2px;
+}
+
+/* STEP 3: CHECKOUT */
+.checkout-body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 4px;
+}
+
+.checkout-summary {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.checkout-item-name {
+  font-size: 0.7rem;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 3px;
+  text-transform: uppercase;
+}
+
+.summary-top {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.strike-price {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: #1e1b4b;
+  text-decoration: line-through;
+}
+
+.save-badge {
+  background-color: #39e81c;
+  color: #052e16;
+  font-size: 0.58rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.final-price {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #ef1d1d;
+}
+
+.btn-qris {
+  background-color: #39e81c;
+  color: #ffffff;
+  border: none;
+  border-radius: 14px;
+  padding: 13px 18px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: filter 0.15s ease, transform 0.15s ease;
+}
+
+.btn-qris:hover {
+  filter: brightness(0.95);
+  transform: translateY(-1px);
+}
+/* IKON ROBUX KUNING (ROBLOX) */
+.robux-badge {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 4px auto 6px;
+}
+
+.robux-badge img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+/* MODAL DETAIL PESANAN (KONFIRMASI QRIS) */
+.order-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(6, 7, 22, 0.78);
+  backdrop-filter: blur(3px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 999;
+}
+
+.order-modal-overlay.active {
+  display: flex;
+}
+
+.order-modal-box {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  background-color: #ffffff;
+  color: #111827;
+  padding: 22px 22px 24px;
+  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.55);
+  animation: orderPopIn 0.18s ease;
+}
+
+@keyframes orderPopIn {
+  from {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.order-close-btn {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1;
+  color: #111827;
+  cursor: pointer;
+}
+
+.order-modal-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 4px;
+}
+
+.order-modal-subtitle {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 18px;
+}
+
+.order-item-pill-wrap {
+  position: relative;
+  margin-bottom: 18px;
+  padding-top: 8px;
+}
+
+.order-pill-badge {
+  position: absolute;
+  top: 0;
+  left: 14px;
+  background-color: #2e1065;
+  color: #ffffff;
+  font-size: 0.58rem;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  z-index: 2;
+}
+
+.order-pill-badge i {
+  color: #facc15;
+}
+
+.order-item-pill {
+  background-color: #c7c6ff;
+  border-radius: 999px;
+  padding: 12px 22px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.order-item-pill img {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.order-pill-name {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #111827;
+  line-height: 1.2;
+}
+
+.order-info-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 24px;
+  font-size: 0.85rem;
+}
+
+.order-info-row {
+  display: grid;
+  grid-template-columns: 118px 1fr;
+  align-items: center;
+  gap: 8px;
+}
+
+.order-info-label {
+  font-weight: 700;
+  color: #111827;
+}
+
+.order-info-value {
+  font-weight: 800;
+  color: #111827;
+  word-break: break-word;
+}
+
+.order-modal-footer {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 6px;
+}
+
+.order-total-label {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #111827;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+
+.order-total-price {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #ff1e1e;
+  line-height: 1.1;
+}
+
+.btn-order-confirm {
+  background-color: #1610f2;
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  padding: 13px 26px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: filter 0.15s ease, transform 0.15s ease;
+}
+
+.btn-order-confirm:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+/* KUNCI UKURAN IKON DI DALAM KARTU NOMINAL */
+.nominal-card .ff-badge,
+.nominal-card .robux-badge,
+.nominal-card .vp-badge,
+.nominal-card .item-icon {
+  width: 46px !important;
+  height: 46px !important;
+  min-height: 46px !important;
+  max-height: 46px !important;
+  margin: 4px auto 6px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow: hidden !important;
+}
+
+.nominal-card .ff-badge img,
+.nominal-card .robux-badge img,
+.nominal-card .vp-badge img,
+.nominal-card .item-icon img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  object-fit: contain !important;
+  display: block !important;
+}
+/* TAMPILAN BARCODE QRIS SETELAH KLIK KONFIRMASI */
+.qris-pay-box {
+  background-color: #07091f;
+  color: #ffffff;
+  max-width: 440px;
+  border-radius: 22px;
+  padding: 22px 20px 24px;
+}
+
+.qris-pay-box .order-close-btn {
+  color: #ffffff;
+  font-size: 1.6rem;
+}
+
+.qris-summary-card {
+  background-color: #ffffff;
+  color: #111827;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-top: 10px;
+  margin-bottom: 16px;
+  text-align: left;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.qris-summary-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px;
+  background-color: #ffffff;
+}
+
+.qris-summary-top img {
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.qris-summary-item {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.25;
+}
+
+.qris-summary-price {
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #111827;
+  margin-top: 2px;
+}
+
+.qris-method-bar {
+  background-color: #f8fafc;
+  border-top: 1px solid #e5e7eb;
+  padding: 9px 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  font-style: italic;
+  color: #111827;
+  text-transform: uppercase;
+}
+
+.qris-logo-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background-color: #ef4444;
+  color: #ffffff;
+  font-style: normal;
+  font-size: 0.72rem;
+  font-weight: 900;
+  padding: 2px 7px;
+  border-radius: 4px;
+  letter-spacing: 0.5px;
+}
+
+.qris-instruction {
+  font-size: 0.76rem;
+  font-style: italic;
+  font-weight: 700;
+  color: #f8fafc;
+  line-height: 1.45;
+  margin: 0 auto 16px;
+  max-width: 360px;
+}
+
+.qris-code-card {
+  background-color: #ffffff;
+  color: #111827;
+  border-radius: 16px;
+  padding: 12px 14px 10px;
+  width: 210px;
+  margin: 0 auto 18px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+.qris-code-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -35px;
+  width: 115px;
+  height: 76px;
+  background-color: #ef1d1d;
+  transform: rotate(-32deg);
+  z-index: 0;
+}
+
+.qris-code-card::after {
+  content: "";
+  position: absolute;
+  bottom: -24px;
+  right: -24px;
+  width: 72px;
+  height: 72px;
+  background-color: #ef1d1d;
+  transform: rotate(35deg);
+  z-index: 0;
+}
+
+.qris-code-content {
+  position: relative;
+  z-index: 1;
+}
+
+.qris-merchant-name {
+  font-size: 0.85rem;
+  font-weight: 900;
+  color: #111827;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+.qris-nmid {
+  font-size: 0.55rem;
+  font-weight: 800;
+  color: #1f2937;
+  margin-top: 1px;
+}
+
+.qris-terminal-code {
+  font-size: 0.62rem;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.qris-qr-box {
+  background-color: #ffffff;
+  padding: 6px;
+  border-radius: 8px;
+  display: inline-block;
+  border: 1px solid #e5e7eb;
+}
+
+.qris-qr-box img {
+  width: 132px;
+  height: 132px;
+  display: block;
+}
+
+.qris-footer-note {
+  font-size: 0.56rem;
+  font-weight: 800;
+  color: #111827;
+  margin-top: 6px;
+  line-height: 1.25;
+}
+
+.qris-footer-note span {
+  display: block;
+  font-size: 0.48rem;
+  font-weight: 600;
+  color: #4b5563;
+}
+
+.btn-save-qris {
+  width: 100%;
+  max-width: 340px;
+  background-color: #0b16ff;
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  padding: 13px 20px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  box-shadow: 0 8px 20px rgba(11, 22, 255, 0.4);
+  transition: filter 0.15s ease, transform 0.15s ease;
+}
+
+.btn-save-qris:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+/* TAMPILAN BARCODE QRIS SETELAH KLIK KONFIRMASI */
+.qris-pay-box {
+  background-color: #07091f;
+  color: #ffffff;
+  max-width: 440px;
+  border-radius: 22px;
+  padding: 22px 20px 24px;
+}
+
+.qris-pay-box .order-close-btn {
+  color: #ffffff;
+  font-size: 1.6rem;
+}
+
+.qris-summary-card {
+  background-color: #ffffff;
+  color: #111827;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-top: 10px;
+  margin-bottom: 16px;
+  text-align: left;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.qris-summary-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px;
+  background-color: #ffffff;
+}
+
+.qris-summary-top img {
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.qris-summary-item {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.25;
+}
+
+.qris-summary-price {
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #111827;
+  margin-top: 2px;
+}
+
+.qris-method-bar {
+  background-color: #f8fafc;
+  border-top: 1px solid #e5e7eb;
+  padding: 9px 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  font-style: italic;
+  color: #111827;
+  text-transform: uppercase;
+}
+
+.qris-logo-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background-color: #ef4444;
+  color: #ffffff;
+  font-style: normal;
+  font-size: 0.72rem;
+  font-weight: 900;
+  padding: 2px 7px;
+  border-radius: 4px;
+  letter-spacing: 0.5px;
+}
+
+.qris-instruction {
+  font-size: 0.76rem;
+  font-style: italic;
+  font-weight: 700;
+  color: #f8fafc;
+  line-height: 1.45;
+  margin: 0 auto 16px;
+  max-width: 360px;
+}
+
+.qris-code-card {
+  background-color: #ffffff;
+  color: #111827;
+  border-radius: 16px;
+  padding: 12px 14px 10px;
+  width: 210px;
+  margin: 0 auto 18px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+.qris-code-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -35px;
+  width: 115px;
+  height: 76px;
+  background-color: #ef1d1d;
+  transform: rotate(-32deg);
+  z-index: 0;
+}
+
+.qris-code-card::after {
+  content: "";
+  position: absolute;
+  bottom: -24px;
+  right: -24px;
+  width: 72px;
+  height: 72px;
+  background-color: #ef1d1d;
+  transform: rotate(35deg);
+  z-index: 0;
+}
+
+.qris-code-content {
+  position: relative;
+  z-index: 1;
+}
+
+.qris-merchant-name {
+  font-size: 0.85rem;
+  font-weight: 900;
+  color: #111827;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+.qris-nmid {
+  font-size: 0.55rem;
+  font-weight: 800;
+  color: #1f2937;
+  margin-top: 1px;
+}
+
+.qris-terminal-code {
+  font-size: 0.62rem;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.qris-qr-box {
+  background-color: #ffffff;
+  padding: 6px;
+  border-radius: 8px;
+  display: inline-block;
+  border: 1px solid #e5e7eb;
+}
+
+.qris-qr-box img {
+  width: 132px;
+  height: 132px;
+  display: block;
+}
+
+.qris-footer-note {
+  font-size: 0.56rem;
+  font-weight: 800;
+  color: #111827;
+  margin-top: 6px;
+  line-height: 1.25;
+}
+
+.qris-footer-note span {
+  display: block;
+  font-size: 0.48rem;
+  font-weight: 600;
+  color: #4b5563;
+}
+
+.btn-save-qris {
+  width: 100%;
+  max-width: 340px;
+  background-color: #0b16ff;
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  padding: 13px 20px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  box-shadow: 0 8px 20px rgba(11, 22, 255, 0.4);
+  transition: filter 0.15s ease, transform 0.15s ease;
+}
+
+.btn-save-qris:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
