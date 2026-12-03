@@ -1446,7 +1446,7 @@
         const itemIconSrc = selectedItem.icon || getDefaultIconForGame();
 
         if (qrisBarcodeEl) {
-          qrisBarcodeEl.src = "Qris.png";
+          qrisBarcodeEl.src = "ris.png";
           qrisBarcodeEl.alt = "Barcode QRIS Pembayaran";
         }
         if (qrisNameEl) qrisNameEl.textContent = selectedItem.name;
@@ -1500,83 +1500,6 @@
   })();
 </script>
 
-  
-
-      if (closeQrisPaymentBtn && qrisPaymentModal) {
-        closeQrisPaymentBtn.addEventListener("click", () => {
-          qrisPaymentModal.classList.remove("active");
-        });
-      }
-
-    const qrisPaymentModal = document.getElementById("qris-payment-modal");
-    const closeQrisPaymentBtn = document.getElementById("close-qris-payment-modal");
-    const btnSaveQris = document.getElementById("btn-save-qris");
-    let currentOrderAccount = "-";
-
-    if (btnOrderConfirm && orderModal) {
-      btnOrderConfirm.addEventListener("click", () => {
-        currentOrderAccount = document.getElementById("modal-player-id")?.textContent || "-";
-
-        const qrisIconEl = document.getElementById("qris-item-icon");
-        const qrisNameEl = document.getElementById("qris-item-name");
-        const qrisPriceEl = document.getElementById("qris-item-price");
-        const qrisBarcodeEl = document.getElementById("qris-barcode-img");
-
-        const itemIconSrc = selectedItem.icon || getDefaultIconForGame();
-
-        if (qrisIconEl) {
-          qrisIconEl.src = itemIconSrc;
-          qrisIconEl.alt = selectedItem.name;
-        }
-        if (qrisNameEl) qrisNameEl.textContent = selectedItem.name;
-        if (qrisPriceEl) qrisPriceEl.textContent = selectedItem.price;
-
-        if (qrisBarcodeEl) {
-          const qrText = `STARCROS|${selectedItem.gameName}|${currentOrderAccount}|${selectedItem.name}|${selectedItem.price}`;
-          qrisBarcodeEl.src = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${encodeURIComponent(qrText)}`;
-        }
-
-        orderModal.classList.remove("active");
-        if (qrisPaymentModal) {
-          qrisPaymentModal.classList.add("active");
-        }
-      });
-    }
-
-    if (closeQrisPaymentBtn && qrisPaymentModal) {
-      closeQrisPaymentBtn.addEventListener("click", () => {
-        qrisPaymentModal.classList.remove("active");
-      });
-    }
-
-    qrisPaymentModal?.addEventListener("click", (e) => {
-      if (e.target === qrisPaymentModal) {
-        qrisPaymentModal.classList.remove("active");
-      }
-    });
-
-    if (btnSaveQris) {
-      btnSaveQris.addEventListener("click", () => {
-        const qrImg = document.getElementById("qris-barcode-img");
-        if (!qrImg || !qrImg.src) return;
-
-        fetch(qrImg.src)
-          .then((res) => res.blob())
-          .then((blob) => {
-            const url = URL.createObjectURL(blob);
-            const a = document.createElement("a");
-            a.href = url;
-            a.download = `QRIS-${selectedItem.name.replace(/\s+/g, "-")}.png`;
-            document.body.appendChild(a);
-            a.click();
-            a.remove();
-            URL.revokeObjectURL(url);
-          })
-          .catch(() => {
-            window.open(qrImg.src, "_blank");
-          });
-      });
-    }
 </script>
 </body>
 
