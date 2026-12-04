@@ -358,3 +358,11 @@ a {
     border-radius: 26px;
   }
 }
+
+.page-wrapper {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 16px 24px 48px;
+  box-sizing: border-box;
+}
